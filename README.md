@@ -20,7 +20,7 @@ O pacote **não traz migration**: a tabela `socrates_outbox` já existe em cada 
 ## Instalar num sistema
 
 ```bash
-composer config repositories.socrates-client vcs git@github.com:urbanodev81/socrates-client.git
+composer config repositories.socrates-client vcs https://github.com/urbanodev81/socrates-client
 composer require urbanodev/socrates-client:0.1.0
 ```
 
