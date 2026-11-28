@@ -1,0 +1,40 @@
+{
+    "name": "urbanodev/socrates-client",
+    "description": "Como um sistema da casa fala com o Sócrates: transporte com token do projeto, outbox com Idempotency-Key, presença, relato de backup e o comando remoto com assinatura v2 (data + número único).",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.4",
+        "illuminate/console": "^12.0 || ^13.0",
+        "illuminate/database": "^12.0 || ^13.0",
+        "illuminate/http": "^12.0 || ^13.0",
+        "illuminate/queue": "^12.0 || ^13.0",
+        "illuminate/support": "^12.0 || ^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^11.0",
+        "phpunit/phpunit": "^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "UrbanoDev\\SocratesClient\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "UrbanoDev\\SocratesClient\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "UrbanoDev\\SocratesClient\\SocratesClientServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true
+    }
+}
